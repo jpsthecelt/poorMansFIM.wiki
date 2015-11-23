@@ -53,183 +53,183 @@ Then, after appropriate investigation of the file-change, the administrator exec
 ### 4.	Appendix B: List of monitored Files/(Registry Keys for Windows):
 
 Red Hat:
-_/etc/security/user_
-_/etc/security/login.cfg_
-_/etc/inetd.conf_
-_/etc/rc.tcpip_
-_/etc/inittab_
-_/etc/inetd.conf_
-_/etc/ftpusers_
-_/etc/mail/sendmail.cf_
-_/etc/security_
-_/etc/passwd_
-_/etc/group_
-_/etc/motd_
-_/etc/ntp.conf_
-_/etc/hosts.equiv_
-_/etc/tunables/nextboot_
-_/etc/security/limits_
-_/etc/security/audit/config_
-_/etc/usr/lib/security/mkuser.default auditclasses_
-_/etc/syslog.conf_
-_/etc/ssh/sshd_config_
-_/etc/shosts.equiv_
-_/etc/snmp.conf_
-_/etc/ntp.conf_
-_/sbin_
-_/bin_
-_/lib_
-_/mnt_
-_/mnt/floppy_
-_/root_
-_/boot_
-_/etc_
-_/etc/mtab_
-_/etc/shadow_
-_/etc/rc.d_
-_/etc/pam.d      _
-_/etc/hosts_
-_/etc/hosts.allow_
-_/etc/hosts/deny_
-_/var/spool_
-_/var/spool/cron_
-_/var/spool/mqueue_
-_/var/spool/mail_
+* _/etc/security/user_
+* _/etc/security/login.cfg_
+* _/etc/inetd.conf_
+* _/etc/rc.tcpip_
+* _/etc/inittab_
+* _/etc/inetd.conf_
+* _/etc/ftpusers_
+* _/etc/mail/sendmail.cf_
+* _/etc/security_
+* _/etc/passwd_
+* _/etc/group_
+* _/etc/motd_
+* _/etc/ntp.conf_
+* _/etc/hosts.equiv_
+* _/etc/tunables/nextboot_
+* _/etc/security/limits_
+* _/etc/security/audit/config_
+* _/etc/usr/lib/security/mkuser.default auditclasses_
+* _/etc/syslog.conf_
+* _/etc/ssh/sshd_config_
+* _/etc/shosts.equiv_
+* _/etc/snmp.conf_
+* _/etc/ntp.conf_
+* _/sbin_
+* _/bin_
+* _/lib_
+* _/mnt_
+* _/mnt/floppy_
+* _/root_
+* _/boot_
+* _/etc_
+* _/etc/mtab_
+* _/etc/shadow_
+* _/etc/rc.d_
+* _/etc/pam.d      _
+* _/etc/hosts_
+* _/etc/hosts.allow_
+* _/etc/hosts/deny_
+* _/var/spool_
+* _/var/spool/cron_
+* _/var/spool/mqueue_
+* _/var/spool/mail_
 
  
 Solaris:
-_/etc/hosts.deny_
-_/etc/hosts.allow_
-_/etc/init.d_
-_/etc/default/login_
-_/etc/syslog.conf_
-_/etc/default/init_
-_/etc/hosts.equiv_
-_/etc/ssh/sshd_config_
-_/etc/pam.conf_
-_/etc/ftpd/ftpusers_
-_/etc/default/passwd_
-_/etc/passwd_
-_/etc/profile_
-_/etc/.login_
-_/etc/ftpd/ftpaccess_
-_/etc/motd_
-_/etc/issue_
-_/etc/ntp.conf_
-_/etc/default/telnetd_
-_/etc/group_
-_/etc/ldap.conf_
-_/var/ldap/ldap_client_file_
-_/etc/snmp.conf_
-_/sbin_
-_/bin_
-_/lib_
-_/mnt_
-_/mnt/floppy_
-_/root_
-_/boot_
-_/etc_
-_/etc/mtab_
-_/etc/shadow_
-_/etc/rc.d_
-_/etc/pam.d      _
-_/etc/hosts_
-_/etc/hosts.allow_
-_/etc/hosts/deny_
-_/var/spool_
-_/var/spool/cron_
-_/var/spool/mqueue_
-_/var/spool/mail_
+* _/etc/hosts.deny_
+* _/etc/hosts.allow_
+* _/etc/init.d_
+* _/etc/default/login_
+* _/etc/syslog.conf_
+* _/etc/default/init_
+* _/etc/hosts.equiv_
+* _/etc/ssh/sshd_config_
+* _/etc/pam.conf_
+* _/etc/ftpd/ftpusers_
+* _/etc/default/passwd_
+* _/etc/passwd_
+* _/etc/profile_
+* _/etc/.login_
+* _/etc/ftpd/ftpaccess_
+* _/etc/motd_
+* _/etc/issue_
+* _/etc/ntp.conf_
+* _/etc/default/telnetd_
+* _/etc/group_
+* _/etc/ldap.conf_
+* _/var/ldap/ldap_client_file_
+* _/etc/snmp.conf_
+* _/sbin_
+* _/bin_
+* _/lib_
+* _/mnt_
+* _/mnt/floppy_
+* _/root_
+* _/boot_
+* _/etc_
+* _/etc/mtab_
+* _/etc/shadow_
+* _/etc/rc.d_
+* _/etc/pam.d      _
+* _/etc/hosts_
+* _/etc/hosts.allow_
+* _/etc/hosts/deny_
+* _/var/spool_
+* _/var/spool/cron_
+* _/var/spool/mqueue_
+* _/var/spool/mail_
 
 
  
 AIX:
-_/etc/security/user_
-_/etc/security/login.cfg_
-_/etc/inetd.conf_
-_/etc/rc.tcpip_
-_/etc/inittab_
-_/etc/inetd.conf_
-_/etc/ftpusers_
-_/etc/mail/sendmail.cf_
-_/etc/security_
-_/etc/passwd_
-_/etc/group_
-_/etc/motd_
-_/etc/ntp.conf_
-_/etc/hosts.equiv_
-_/etc/tunables/nextboot_
-_/etc/security/limits_
-_/etc/security/audit/config_
-_/etc/usr/lib/security/mkuser.default auditclasses_
-_/etc/syslog.conf_
-_/etc/ssh/sshd_config_
-_/etc/shosts.equiv_
-_/etc/snmp.conf_
-_/etc/ntp.conf_
-_/sbin_
-_/bin_
-_/lib_
-_/mnt_
-_/mnt/floppy_
-_/root_
-_/boot_
-_/etc_
-_/etc/mtab_
-_/etc/shadow_
-_/etc/rc.d_
-_/etc/pam.d      _
-_/etc/hosts_
-_/etc/hosts.allow_
-_/etc/hosts/deny_
-_/var/spool_
-_/var/spool/cron_
-_/var/spool/mqueue_
-_/var/spool/mail_
+* _/etc/security/user_
+* _/etc/security/login.cfg_
+* _/etc/inetd.conf_
+* _/etc/rc.tcpip_
+* _/etc/inittab_
+* _/etc/inetd.conf_
+* _/etc/ftpusers_
+* _/etc/mail/sendmail.cf_
+* _/etc/security_
+* _/etc/passwd_
+* _/etc/group_
+* _/etc/motd_
+* _/etc/ntp.conf_
+* _/etc/hosts.equiv_
+* _/etc/tunables/nextboot_
+* _/etc/security/limits_
+* _/etc/security/audit/config_
+* _/etc/usr/lib/security/mkuser.default auditclasses_
+* _/etc/syslog.conf_
+* _/etc/ssh/sshd_config_
+* _/etc/shosts.equiv_
+* _/etc/snmp.conf_
+* _/etc/ntp.conf_
+* _/sbin_
+* _/bin_
+* _/lib_
+* _/mnt_
+* _/mnt/floppy_
+* _/root_
+* _/boot_
+* _/etc_
+* _/etc/mtab_
+* _/etc/shadow_
+* _/etc/rc.d_
+* _/etc/pam.d      _
+* _/etc/hosts_
+* _/etc/hosts.allow_
+* _/etc/hosts/deny_
+* _/var/spool_
+* _/var/spool/cron_
+* _/var/spool/mqueue_
+* _/var/spool/mail_
 
  
 Windows:
-_$(HKLM_WNTCV)\Winlogon|ScreenSaverGracePeriod_
-_$(HKLM_WNTCV)\Winlogon|cachedlogonscount_
-_$(HKLM_WNTCV)\Winlogon|defaultpassword value_
-_$(HKLM_WCV)\policies\system|legalnoticecaption_
-_$(HKLM_WCV)\policies\system|legalnoticetext_
-_$(HKLM_WCV)\Policies\system|DisableBkGndGroupPolicy_
-_$(HKLM_CCS)\Control\Lsa|FIPSAlgorithmPolicy_
-_$(HKLM_CCS)\Control\Lsa|RestrictAnonymous_
-_$(HKLM_CCS)\Control\Lsa|RestrictAnonymousSAM_
-_$(HKLM_CCS)\Control\Lsa|auditbaseobjects_
-_$(HKLM_CCS)\Control\Lsa|everyoneincludesanonymous_
-_$(HKLM_CCS)\Control\Lsa|nolmhash_
-_$(HKCU)\Control Panel\Desktop|ScreenSaveTimeOut_
-_$(HKLM_Services)\NetLogon\parameters|requirestrongkey_
-_$(HKLM_Services)\Netlogon\Parameters|DisablePasswordChange_
-_$(HKLM_Services)\Netlogon\Parameters|maximumpasswordage_
-_$(HKLM_Services)\Netlogon\Parameters|maxpasswordage_
-_$(HKLM_Services)\Netlogon\Parameters|refusepasswordchange_
-_$(HKLM_Services)\Netlogon\Parameters|requiresignorseal_
-_$(HKLM_Services)\Netlogon\Parameters|sealsecurechannel_
-_$(HKLM_Services)\Netlogon\Parameters|signsecurechannel_
-_$(HKLM_Services)\SNMP\Parameters\PermittedManagers_
-_$(HKLM_Services)\SNMP\Parameters\ValidCommunities_
-_$(HKLM_Services)\lanmanserver\parameters|enablesecuritysignature_
-_$(HKLM_Services)\lanmanworkstation\parameters|enableplaintextpassword_
-_$(HKLM_Services)\lanmanworkstation\parameters|requiresecuritysignature_
-_$(HKLM_Services)\lanmanserver\parameters|restrictnullsessaccess_
-_$(HKLM_Services)\lanmanworkstation\Parameters|enablesecuritysignature_
-_$(HKLM_Services)\LanmanWorkstation\Parameters|EnablePlainTestPassword_
-_$(HKLM)\Software\Policies\Microsoft\W32time\Parameters|NTPServer_
-_$(HKLM_CCS)\Control\Lsa|limitblankpassworduse_
-_$(HKLM_Services)\Eventlog\Security|WarningLevel_
-_$(HKLM)\SYSTEM\ControlSet001\Control\Terminal Server\WinStations\RDP-Tcp|MinEncryptionLevel_
-_$(HKLM)\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp|MinEncryptionLevel_
-_$(HKLM)\SECURITY\Policy\Secrets\SAC_
-_$(HKLM)\SECURITY\Policy\Secrets\SAI_
-_$(HKLM)\SECURITY\SAM\Domains\Account_
-_$(HKLM)\SECURITY\SAM\Domains\Account\Users_
-_$(HKLM_CCS)\Control\LSA_
-_$(HKLM_CCS)\Control\LSA|LsaPid_
-_HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa|restrictanonymoussam_
+* _$(HKLM_WNTCV)\Winlogon|ScreenSaverGracePeriod_
+* _$(HKLM_WNTCV)\Winlogon|cachedlogonscount_
+* _$(HKLM_WNTCV)\Winlogon|defaultpassword value_
+* _$(HKLM_WCV)\policies\system|legalnoticecaption_
+* _$(HKLM_WCV)\policies\system|legalnoticetext_
+* _$(HKLM_WCV)\Policies\system|DisableBkGndGroupPolicy_
+* _$(HKLM_CCS)\Control\Lsa|FIPSAlgorithmPolicy_
+* _$(HKLM_CCS)\Control\Lsa|RestrictAnonymous_
+* _$(HKLM_CCS)\Control\Lsa|RestrictAnonymousSAM_
+* _$(HKLM_CCS)\Control\Lsa|auditbaseobjects_
+* _$(HKLM_CCS)\Control\Lsa|everyoneincludesanonymous_
+* _$(HKLM_CCS)\Control\Lsa|nolmhash_
+* _$(HKCU)\Control Panel\Desktop|ScreenSaveTimeOut_
+* _$(HKLM_Services)\NetLogon\parameters|requirestrongkey_
+* _$(HKLM_Services)\Netlogon\Parameters|DisablePasswordChange_
+* _$(HKLM_Services)\Netlogon\Parameters|maximumpasswordage_
+* _$(HKLM_Services)\Netlogon\Parameters|maxpasswordage_
+* _$(HKLM_Services)\Netlogon\Parameters|refusepasswordchange_
+* _$(HKLM_Services)\Netlogon\Parameters|requiresignorseal_
+* _$(HKLM_Services)\Netlogon\Parameters|sealsecurechannel_
+* _$(HKLM_Services)\Netlogon\Parameters|signsecurechannel_
+* _$(HKLM_Services)\SNMP\Parameters\PermittedManagers_
+* _$(HKLM_Services)\SNMP\Parameters\ValidCommunities_
+* _$(HKLM_Services)\lanmanserver\parameters|enablesecuritysignature_
+* _$(HKLM_Services)\lanmanworkstation\parameters|enableplaintextpassword_
+* _$(HKLM_Services)\lanmanworkstation\parameters|requiresecuritysignature_
+* _$(HKLM_Services)\lanmanserver\parameters|restrictnullsessaccess_
+* _$(HKLM_Services)\lanmanworkstation\Parameters|enablesecuritysignature_
+* _$(HKLM_Services)\LanmanWorkstation\Parameters|EnablePlainTestPassword_
+* _$(HKLM)\Software\Policies\Microsoft\W32time\Parameters|NTPServer_
+* _$(HKLM_CCS)\Control\Lsa|limitblankpassworduse_
+* _$(HKLM_Services)\Eventlog\Security|WarningLevel_
+* _$(HKLM)\SYSTEM\ControlSet001\Control\Terminal Server\WinStations\RDP-Tcp|MinEncryptionLevel_
+* _$(HKLM)\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp|MinEncryptionLevel_
+* _$(HKLM)\SECURITY\Policy\Secrets\SAC_
+* _$(HKLM)\SECURITY\Policy\Secrets\SAI_
+* _$(HKLM)\SECURITY\SAM\Domains\Account_
+* _$(HKLM)\SECURITY\SAM\Domains\Account\Users_
+* _$(HKLM_CCS)\Control\LSA_
+* _$(HKLM_CCS)\Control\LSA|LsaPid_
+* _HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Lsa|restrictanonymoussam_
 
  
 ### 5.	Appendix C: FIM Fixlets/Analyses:
