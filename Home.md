@@ -236,13 +236,13 @@ Windows:
 
 1.	Properties corresponding to each operating system were created (like FIM-WINcksumNotMatch), the relevance for which was:
 
-line 1 of file "FIMwindows_dataChecksum.txt" of parent folder of regapp "BESClient.exe" != sha1 of file "FIMwindows_data.txt" of parent folder of regapp "BESClient.exe"
+**line 1 of file "FIMwindows_dataChecksum.txt" of parent folder of regapp "BESClient.exe" != sha1 of file "FIMwindows_data.txt" of parent folder of regapp "BESClient.exe"**
 
 The equivalent relevance for each system was used in triggering the reports (see step 2, below)
 
 2.	We created web reports of each of the analyses, above,  and saved them as ‘public’, then ‘triggering’ them to be emailed, based on the following relevance (replace the names of the different operating systems where you see Win, below). For example, the ‘saved Windows analysis’ report was triggered by the following relevance:
 
-disjunction of ((((value of it = "True") of results   from (bes properties whose (name of it contains "FIM-WINcksumNotMatch")) whose(not error flag of it)  of it )) of bes computers whose (operating system of it contains "Win"))  
+**disjunction of ((((value of it = "True") of results   from (bes properties whose (name of it contains "FIM-WINcksumNotMatch")) whose(not error flag of it)  of it )) of bes computers whose (operating system of it contains "Win")) ** 
 
 [the ‘translation’ of the above relevance is: ‘evaluate as true if any of the machines with the Windows operating system show the FIM-WINcksumNotMatch flag as ‘true’ (and do not indicate any errors)]
 
